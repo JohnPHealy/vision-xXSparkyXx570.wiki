@@ -14,6 +14,8 @@ Initial games that came to mind:
 
 -Hunter Assassin (range of sight)
 
+![](https://cdn.discordapp.com/attachments/829031184562257930/830938307970072586/9k.png)
+
 
 Preferred game ideas:
 -Hunter Assassins vision in a 2d platformer
