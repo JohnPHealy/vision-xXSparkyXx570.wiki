@@ -20,6 +20,6 @@ Initial games that came to mind:
 Preferred game ideas:
 -Hunter Assassins vision in a 2d platformer
 
-the player would only be able to see through a cone light, either by a torch that the player has or simply the players field of view.
+The player would only be able to see through a cone light, either by a torch that the player has or simply the players field of view.
 
 ![](https://cdn.discordapp.com/attachments/829031184562257930/830939381153923132/images.png)
