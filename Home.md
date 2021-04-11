@@ -1,0 +1,15 @@
+Initial games that came to mind:
+![](https://cdn.discordapp.com/attachments/829031184562257930/830937985049690112/Z.png)
+-Superliminal (perspective)
+
+-Antichamber (color coding)
+
+-Assassins Creed (detection)
+
+-Hunter Assassin (range of sight)
+
+
+Preferred game ideas:
+-Hunter Assassins vision in a 2d platformer
+
+the player would only be able to see through a cone light, either by a torch that the player has or simply the players field of view.
