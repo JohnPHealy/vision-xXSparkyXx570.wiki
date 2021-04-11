@@ -10,6 +10,8 @@ Initial games that came to mind:
 
 -Assassins Creed (detection)
 
+![](https://cdn.discordapp.com/attachments/829031184562257930/830938225774034965/Z.png)
+
 -Hunter Assassin (range of sight)
 
 
