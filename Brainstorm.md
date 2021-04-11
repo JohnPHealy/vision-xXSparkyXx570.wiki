@@ -18,6 +18,7 @@ Initial games that came to mind:
 
 
 Preferred game ideas:
+
 -Hunter Assassins vision in a 2d platformer
 
 The player would only be able to see through a cone light, either by a torch that the player has or simply the players field of view.
