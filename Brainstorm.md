@@ -24,3 +24,7 @@ Preferred game ideas:
 The player would only be able to see through a cone light, either by a torch that the player has or simply the players field of view.
 
 ![](https://cdn.discordapp.com/attachments/829031184562257930/830939381153923132/images.png)
+
+Apotheon
+
+![](https://cdn.discordapp.com/attachments/829031184562257930/831082221291962416/Z.png)
