@@ -12,4 +12,6 @@ I then quickly sketched some level ideas and began test building.
 
 After building my first two sketches, I felt the need to add some sort of puzzle that the player would have to piece together. That's when i decided to leave numbers throughout the map that they would have to identify by using the light.
 
+I then made it so that the player would have to remember the order of the numbers 
+
 ![](https://cdn.discordapp.com/attachments/829031184562257930/840205652231192596/unknown.png)
