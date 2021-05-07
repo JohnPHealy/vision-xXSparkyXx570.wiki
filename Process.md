@@ -2,4 +2,8 @@ After researching possible mechanics, I researched online sources to learn how t
 
 I spent a day learning how to use it and began making a point light so that the player could move their mouse to point the light. After a couple hours of attempting, researching and asking for some help I decided to change the light to shine 360 degrees around the player. This allowed me to keep the idea but just meant the player could allows see immediately around them. 
 
-I set up player movement and also to have the platforms interact with the light correctly.
+I set up player movement and also to have the platforms interact with the light correctly. 
+
+I then quickly sketched some level ideas and began test building.
+
+![](https://cdn.discordapp.com/attachments/829031184562257930/840205474442903602/unknown.png)
