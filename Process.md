@@ -15,3 +15,7 @@ After building my first two sketches, I felt the need to add some sort of puzzle
 I then made it so that the player would have to remember the order of the numbers and jump down the hole with the right order.
 
 ![](https://cdn.discordapp.com/attachments/829031184562257930/840205652231192596/unknown.png)
+
+I added a buoyancy feature to create a pool of water that the player is to land in. After they leave the water the will come to a cliff and the only option is to jump.
+
+I added some triggers at the start of the level that would pan the camera over to a room that used lights and shapes to show the controls to the player. I added another trigger so when the player jumps off the cliff, the camera shows another room that represents the end to the level.
