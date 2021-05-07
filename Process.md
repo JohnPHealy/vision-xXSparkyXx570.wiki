@@ -1,0 +1,3 @@
+After researching possible mechanics, I researched online sources to learn how to get the primary mechanic of harsh shadows to work. My lecturer guided me to https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manual/2DLightProperties.html which is where I was able to install the software that would render the shadows and multiple types of lights.
+
+I spent a day learning how to use it and began making a point light so that the player could move their mouse to point the light. After a couple hours of attempting, researching and asking for some help I decided to change the light to shine 360 degrees around the player. This allowed me to keep the idea but just meant the player could allows see immediately around them.
