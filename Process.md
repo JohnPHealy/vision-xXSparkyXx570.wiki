@@ -19,3 +19,7 @@ I then made it so that the player would have to remember the order of the number
 I added a buoyancy feature to create a pool of water that the player is to land in. After they leave the water the will come to a cliff and the only option is to jump.
 
 I added some triggers at the start of the level that would pan the camera over to a room that used lights and shapes to show the controls to the player. I added another trigger so when the player jumps off the cliff, the camera shows another room that represents the end to the level.
+
+After some classmates playtested the level:
+
+I learned to add sound effect triggers. I wanted to implement a constant white eary noise. I added some sound effects near the numbers that were scattered around the map to signify that they were important. I also added triggers to make sounds of the player falling into the pool of water.
