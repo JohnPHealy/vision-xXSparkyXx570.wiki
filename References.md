@@ -4,6 +4,8 @@ https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manua
 
 https://www.youtube.com/playlist?list=PLpmU2Xa7mzmAp6fmPnWW96NOK5Bpa6YEb
 
+https://www.youtube.com/watch?v=KOf3P5y19Bw
+
 https://www.youtube.com/watch?v=qGAsgIJ-c38&t=46s
 
 Sound Effects:
