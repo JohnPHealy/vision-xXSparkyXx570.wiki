@@ -7,3 +7,7 @@ I set up player movement and also to have the platforms interact with the light 
 I then quickly sketched some level ideas and began test building.
 
 ![](https://cdn.discordapp.com/attachments/829031184562257930/840205474442903602/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/829031184562257930/840205562960674857/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/829031184562257930/840205652231192596/unknown.png)
